@@ -2,7 +2,7 @@ import java.util.*;
 
 public class Main {
     public static void main(String[] args) {
-      String str="tes34ytr";
+      String str="tes34y@tr&tr";
       int digc=0;
       int spc=0;
       for(int i=0;i<str.length();i++){
@@ -11,7 +11,7 @@ public class Main {
           {
             digc++;
           }
-          else if(!(ch>='A' && ch<='Z') || (ch>='a' && ch<='z')){
+          else if(!(ch>='A' && ch<='Z') && !(ch>='a' && ch<='z')){
             spc++;
           }
       }
